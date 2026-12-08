@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Thymeleaf 初始化验证</title>
+</head>
+<body>
+<h1 th:text="${message}">默认消息</h1>
+
+<form method="get" th:action="@{/demo/user/page}">
+    <label for="username">用户名：</label>
+    <input id="username" name="username" type="text" th:value="${username}">
+    <button type="submit">查询</button>
+</form>
+
+<p>
+    快速切换：
+    <a th:href="@{/demo/user/page(username='alice')}">alice</a>
+    <span> | </span>
+    <a th:href="@{/demo/user/page(username='bob')}">bob</a>
+</p>
+
+<table border="1" cellpadding="6">
+    <caption>用户信息</caption>
+    <tr>
+        <th>编号</th>
+        <td th:text="${user.id}"></td>
+    </tr>
+    <tr>
+        <th>登录名</th>
+        <td th:text="${user.username}"></td>
+    </tr>
+    <tr>
+        <th>显示名称</th>
+        <td th:text="${user.displayName}"></td>
+    </tr>
+    <tr>
+        <th>角色</th>
+        <td th:text="${user.role}"></td>
+    </tr>
+    <tr>
+        <th>状态</th>
+        <td th:text="${user.status}"></td>
+    </tr>
+</table>
+
+</body>
+</html>

@@ -1,0 +1,7 @@
+org\csu\mypetstore\mapper\UserMapper.class
+org\csu\mypetstore\entity\User.class
+org\csu\mypetstore\service\UserService.class
+org\csu\mypetstore\MypetstoreSsmApplication.class
+org\csu\mypetstore\controller\DemoController.class
+org\csu\mypetstore\controller\UserDemoController.class
+org\csu\mypetstore\dto\UserReadResult.class

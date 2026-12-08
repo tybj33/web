@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: MyPetStore-SSM
+  profiles:
+    # 未显式指定其他环境时，默认激活 dev
+    active: dev
